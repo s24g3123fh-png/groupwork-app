@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>タスク一覧 | グループワーク支援ツール</title>
+  <link rel="stylesheet" href="css/common.css">
+</head>
+<body data-page="tasks">
+  <main>
+    <div id="error-box" class="error-box" role="alert" hidden></div>
+    <div class="row between" style="margin-bottom:12px">
+      <a id="add-link" class="btn" href="#">+ タスクを追加</a>
+      <label style="margin:0;display:flex;align-items:center;gap:6px">
+        <input type="checkbox" id="mine-only"> 自分のタスクだけ
+      </label>
+    </div>
+    <div id="task-list"></div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/common/supabase.js"></script>
+  <script src="js/common/ui.js"></script>
+  <script src="js/common/guard.js"></script>
+  <script src="js/common/layout.js"></script>
+  <script src="js/tasks.js"></script>
+</body>
+</html>

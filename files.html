@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ファイル共有 | グループワーク支援ツール</title>
+  <link rel="stylesheet" href="css/common.css">
+</head>
+<body data-page="files">
+  <main>
+    <div id="error-box" class="error-box" role="alert" hidden></div>
+
+    <section class="card">
+      <label for="file-input" style="margin-top:0">ファイルをアップロード(PDF・Word・Excel・PNG・JPEG、10MB以下)</label>
+      <input id="file-input" type="file"
+             accept=".pdf,.doc,.docx,.xls,.xlsx,.png,.jpg,.jpeg">
+      <button id="upload-btn" class="btn block" type="button">アップロード</button>
+      <div class="muted" id="usage-note" style="margin-top:8px"></div>
+    </section>
+
+    <section class="card">
+      <div class="row">
+        <div style="flex:2;min-width:160px">
+          <label for="search" style="margin-top:0">ファイル名で検索</label>
+          <input id="search" type="search" placeholder="ファイル名">
+        </div>
+        <div style="flex:1;min-width:140px">
+          <label for="sort" style="margin-top:0">並び替え</label>
+          <select id="sort">
+            <option value="date_desc">投稿日(新しい順)</option>
+            <option value="date_asc">投稿日(古い順)</option>
+            <option value="user">投稿者</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <div id="file-list"></div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/common/supabase.js"></script>
+  <script src="js/common/ui.js"></script>
+  <script src="js/common/guard.js"></script>
+  <script src="js/common/layout.js"></script>
+  <script src="js/files.js"></script>
+</body>
+</html>

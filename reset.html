@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>パスワード再設定 | グループワーク支援ツール</title>
+  <link rel="stylesheet" href="css/common.css">
+</head>
+<body data-page="reset">
+  <header class="app-header"><span class="app-title">グループワーク支援ツール</span></header>
+  <main>
+    <div id="error-box" class="error-box" role="alert" hidden></div>
+
+    <section id="request-section" class="card">
+      <h1>パスワード再設定</h1>
+      <p class="muted">登録したメールアドレスを入力すると、再設定用のメールが届きます。
+        メールが届かない場合は、グループのリーダーを通じて開発チームに連絡してください。</p>
+      <form id="request-form" novalidate>
+        <label for="reset-email">メールアドレス</label>
+        <input id="reset-email" type="email" autocomplete="email" required>
+        <button class="btn block" type="submit">再設定メールを送る</button>
+      </form>
+      <p id="sent-note" class="muted" hidden>メールを送信しました。届いたメールのリンクから新しいパスワードを設定してください。</p>
+      <p class="muted" style="margin-top:16px"><a href="login.html">ログインに戻る</a></p>
+    </section>
+
+    <section id="new-section" class="card" hidden>
+      <h1>新しいパスワード</h1>
+      <form id="new-form" novalidate>
+        <label for="new-password">新しいパスワード(8文字以上)</label>
+        <input id="new-password" type="password" autocomplete="new-password" required>
+        <button class="btn block" type="submit">パスワードを変更する</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/common/supabase.js"></script>
+  <script src="js/common/ui.js"></script>
+  <script src="js/common/guard.js"></script>
+  <script src="js/common/layout.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

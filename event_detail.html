@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>予定詳細・出欠 | グループワーク支援ツール</title>
+  <link rel="stylesheet" href="css/common.css">
+</head>
+<body data-page="event_detail">
+  <main>
+    <div id="error-box" class="error-box" role="alert" hidden></div>
+
+    <section class="card">
+      <div class="row between">
+        <h1 id="ev-title" style="margin:0">予定</h1>
+        <a id="edit-link" class="btn secondary small" href="#" hidden>編集</a>
+      </div>
+      <div id="ev-when" class="muted"></div>
+      <div id="ev-place" class="muted"></div>
+      <div id="ev-updated" class="muted"></div>
+    </section>
+
+    <section class="card">
+      <h2 style="margin-top:0">あなたの出欠</h2>
+      <div class="seg" id="answer-seg">
+        <button type="button" class="btn" data-answer="present">出席</button>
+        <button type="button" class="btn" data-answer="absent">欠席</button>
+        <button type="button" class="btn" data-answer="late">遅刻</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 style="margin-top:0">全員の出欠</h2>
+      <div class="stat-row" id="stats"></div>
+      <ul id="att-list" class="list"></ul>
+    </section>
+
+    <p><a id="back-link" href="#">予定一覧に戻る</a></p>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/common/supabase.js"></script>
+  <script src="js/common/ui.js"></script>
+  <script src="js/common/guard.js"></script>
+  <script src="js/common/layout.js"></script>
+  <script src="js/attendance.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>グループ参加 | グループワーク支援ツール</title>
+  <link rel="stylesheet" href="css/common.css">
+</head>
+<body data-page="group_join">
+  <main>
+    <div id="error-box" class="error-box" role="alert" hidden></div>
+    <h1>グループに参加</h1>
+    <form id="join-form" class="card" novalidate>
+      <label for="invite-code">リーダーから受け取った招待コード(英数字8文字)を入力してください</label>
+      <input id="invite-code" type="text" maxlength="8" placeholder="例:K7P2X9QM"
+             autocapitalize="characters" autocomplete="off" style="text-transform:uppercase;letter-spacing:.15em">
+      <button class="btn block" type="submit" id="submit-btn">参加する</button>
+    </form>
+    <p><a href="groups.html">グループ一覧に戻る</a></p>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/common/supabase.js"></script>
+  <script src="js/common/ui.js"></script>
+  <script src="js/common/guard.js"></script>
+  <script src="js/common/layout.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/groups.js"></script>
+</body>
+</html>

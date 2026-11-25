@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>予定一覧 | グループワーク支援ツール</title>
+  <link rel="stylesheet" href="css/common.css">
+</head>
+<body data-page="events">
+  <main>
+    <div id="error-box" class="error-box" role="alert" hidden></div>
+    <div style="margin-bottom:12px"><a id="add-link" class="btn" href="#">+ 予定を追加</a></div>
+    <div id="event-list"></div>
+    <h2 id="past-title" hidden>終わった予定</h2>
+    <div id="past-list"></div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/common/supabase.js"></script>
+  <script src="js/common/ui.js"></script>
+  <script src="js/common/guard.js"></script>
+  <script src="js/common/layout.js"></script>
+  <script src="js/events.js"></script>
+</body>
+</html>

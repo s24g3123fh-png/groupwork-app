@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ログイン | グループワーク支援ツール</title>
+  <link rel="stylesheet" href="css/common.css">
+</head>
+<body data-page="login">
+  <header class="app-header"><span class="app-title">グループワーク支援ツール</span></header>
+  <main>
+    <div id="error-box" class="error-box" role="alert" hidden></div>
+
+    <section id="login-section" class="card">
+      <h1>ログイン</h1>
+      <form id="login-form" novalidate>
+        <label for="login-email">メールアドレス</label>
+        <input id="login-email" type="email" autocomplete="email" required>
+        <label for="login-password">パスワード</label>
+        <input id="login-password" type="password" autocomplete="current-password" required>
+        <button class="btn block" type="submit" id="login-submit">ログイン</button>
+      </form>
+      <p class="muted" style="margin-top:16px">
+        はじめての方は <a href="#" id="to-register">新規登録</a> ／
+        <a href="reset.html">パスワードを忘れた方</a>
+      </p>
+    </section>
+
+    <section id="register-section" class="card" hidden>
+      <h1>新規登録</h1>
+      <form id="register-form" novalidate>
+        <label for="reg-email">メールアドレス</label>
+        <input id="reg-email" type="email" autocomplete="email" required>
+        <label for="reg-email2">メールアドレス(確認のためもう一度)</label>
+        <input id="reg-email2" type="email" autocomplete="off" required>
+        <label for="reg-password">パスワード(8文字以上)</label>
+        <input id="reg-password" type="password" autocomplete="new-password" required>
+        <label for="reg-name">表示名(20文字以内)</label>
+        <input id="reg-name" type="text" maxlength="40" autocomplete="nickname" required>
+        <button class="btn block" type="submit" id="reg-submit">登録してログイン</button>
+      </form>
+      <p class="muted" style="margin-top:16px"><a href="#" id="to-login">ログインに戻る</a></p>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/common/supabase.js"></script>
+  <script src="js/common/ui.js"></script>
+  <script src="js/common/guard.js"></script>
+  <script src="js/common/layout.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

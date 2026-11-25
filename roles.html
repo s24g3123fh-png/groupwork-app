@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>役割 | グループワーク支援ツール</title>
+  <link rel="stylesheet" href="css/common.css">
+</head>
+<body data-page="roles">
+  <main>
+    <div id="error-box" class="error-box" role="alert" hidden></div>
+
+    <form id="role-form" class="card" novalidate>
+      <label for="target" style="margin-top:0">メンバー</label>
+      <select id="target"></select>
+      <label for="preset">役割</label>
+      <select id="preset">
+        <option value="司会">司会</option>
+        <option value="記録">記録</option>
+        <option value="発表">発表</option>
+        <option value="資料作成">資料作成</option>
+        <option value="__free__">自由入力</option>
+      </select>
+      <div id="free-wrap" hidden>
+        <label for="free">役割名(20文字以内)</label>
+        <input id="free" type="text" maxlength="40">
+      </div>
+      <button class="btn block" type="submit" id="add-btn">役割を設定する</button>
+    </form>
+
+    <div id="role-list"></div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/common/supabase.js"></script>
+  <script src="js/common/ui.js"></script>
+  <script src="js/common/guard.js"></script>
+  <script src="js/common/layout.js"></script>
+  <script src="js/roles.js"></script>
+</body>
+</html>

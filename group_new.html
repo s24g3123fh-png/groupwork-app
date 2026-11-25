@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>グループ作成 | グループワーク支援ツール</title>
+  <link rel="stylesheet" href="css/common.css">
+</head>
+<body data-page="group_new">
+  <main>
+    <div id="error-box" class="error-box" role="alert" hidden></div>
+    <h1>グループを作成</h1>
+    <form id="new-form" class="card" novalidate>
+      <label for="group-name">グループ名(30文字以内)</label>
+      <input id="group-name" type="text" maxlength="60" placeholder="例:チーム13 グループ課題">
+      <p class="muted">作成すると招待コード(英数字8文字)が発行されます。あなたがリーダーになります。</p>
+      <button class="btn block" type="submit" id="submit-btn">作成する</button>
+    </form>
+    <p><a href="groups.html">グループ一覧に戻る</a></p>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/common/supabase.js"></script>
+  <script src="js/common/ui.js"></script>
+  <script src="js/common/guard.js"></script>
+  <script src="js/common/layout.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/groups.js"></script>
+</body>
+</html>

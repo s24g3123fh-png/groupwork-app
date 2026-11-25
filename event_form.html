@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>予定登録・編集 | グループワーク支援ツール</title>
+  <link rel="stylesheet" href="css/common.css">
+</head>
+<body data-page="event_form">
+  <main>
+    <div id="error-box" class="error-box" role="alert" hidden></div>
+    <h1 id="form-title">予定を登録</h1>
+    <form id="event-form" class="card" novalidate>
+      <label for="title">予定名(50文字以内)</label>
+      <input id="title" type="text" maxlength="100">
+      <label for="start">日時</label>
+      <input id="start" type="datetime-local">
+      <label for="place">場所(50文字以内・任意)</label>
+      <input id="place" type="text" maxlength="100">
+      <button class="btn block" type="submit" id="submit-btn">登録する</button>
+    </form>
+    <div class="row between">
+      <a id="back-link" href="#">戻る</a>
+      <button id="delete-btn" class="btn danger small" type="button" hidden>削除</button>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/common/supabase.js"></script>
+  <script src="js/common/ui.js"></script>
+  <script src="js/common/guard.js"></script>
+  <script src="js/common/layout.js"></script>
+  <script src="js/events.js"></script>
+</body>
+</html>

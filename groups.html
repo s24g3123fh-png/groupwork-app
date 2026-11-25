@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>グループ一覧 | グループワーク支援ツール</title>
+  <link rel="stylesheet" href="css/common.css">
+</head>
+<body data-page="groups">
+  <main>
+    <div id="error-box" class="error-box" role="alert" hidden></div>
+    <h1>グループ一覧</h1>
+
+    <div class="row" style="margin-bottom:12px">
+      <a class="btn" href="group_new.html">グループを作成</a>
+      <a class="btn secondary" href="group_join.html">グループに参加</a>
+    </div>
+
+    <ul id="group-list" class="list card"><li class="muted">読み込み中...</li></ul>
+
+    <h2>表示名の変更</h2>
+    <form id="name-form" class="card" novalidate>
+      <label for="display-name">表示名(20文字以内)</label>
+      <input id="display-name" type="text" maxlength="40">
+      <button class="btn small" type="submit" style="margin-top:10px">変更する</button>
+    </form>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/common/supabase.js"></script>
+  <script src="js/common/ui.js"></script>
+  <script src="js/common/guard.js"></script>
+  <script src="js/common/layout.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/groups.js"></script>
+</body>
+</html>

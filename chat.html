@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>チャット | グループワーク支援ツール</title>
+  <link rel="stylesheet" href="css/common.css">
+</head>
+<body data-page="chat">
+  <main>
+    <div id="error-box" class="error-box" role="alert" hidden></div>
+
+    <form id="post-form" class="card" novalidate>
+      <label for="body" style="margin-top:0">メッセージ(1,000文字以内)</label>
+      <textarea id="body" maxlength="1100"></textarea>
+      <div class="row between" style="margin-top:8px">
+        <button id="refresh-btn" class="btn secondary small" type="button">更新</button>
+        <button id="post-btn" class="btn" type="submit">投稿する</button>
+      </div>
+    </form>
+
+    <div id="msg-list" class="card"></div>
+    <button id="more-btn" class="btn secondary block" type="button" hidden>さらに読み込む</button>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/common/supabase.js"></script>
+  <script src="js/common/ui.js"></script>
+  <script src="js/common/guard.js"></script>
+  <script src="js/common/layout.js"></script>
+  <script src="js/chat.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>グループホーム | グループワーク支援ツール</title>
+  <link rel="stylesheet" href="css/common.css">
+</head>
+<body data-page="home">
+  <main>
+    <div id="error-box" class="error-box" role="alert" hidden></div>
+    <div id="retention-warn" class="warn-box" hidden></div>
+
+    <section class="card">
+      <div class="muted">招待コード</div>
+      <div class="row between">
+        <span id="invite-code" class="big-code">--------</span>
+        <button id="regen-btn" class="btn secondary small" type="button" hidden>再発行</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 style="margin-top:0">メンバー(<span id="member-count">0</span>人)</h2>
+      <ul id="member-list" class="list"></ul>
+    </section>
+
+    <section class="card">
+      <div class="muted">容量の使用量</div>
+      <div class="meter" aria-hidden="true"><span id="usage-bar" style="width:0%"></span></div>
+      <div id="usage-text">-</div>
+      <div class="muted" style="margin-top:10px">データの削除予定日</div>
+      <div id="delete-date">-</div>
+    </section>
+
+    <button id="leave-btn" class="btn danger" type="button" hidden>グループを退出</button>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/common/supabase.js"></script>
+  <script src="js/common/ui.js"></script>
+  <script src="js/common/guard.js"></script>
+  <script src="js/common/layout.js"></script>
+  <script src="js/groups.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
